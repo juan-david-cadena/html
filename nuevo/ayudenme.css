@@ -1,0 +1,13 @@
+body {
+    background-image: url('a.jpg');
+}
+
+td,
+table {
+    border: 2px solid black;
+}
+
+p {
+    text-shadow: 1px 1px black;
+    color: white;
+}
